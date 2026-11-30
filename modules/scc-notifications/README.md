@@ -118,16 +118,16 @@ when its delivery queue is full, which Pub/Sub correctly treats as backpressure.
 
 | Name | Version |
 | ---- | ------- |
-| terraform | >= 1.11, < 2.0 |
-| google | >= 7.0, < 8.6 |
-| google-beta | >= 7.0, < 8.6 |
+| terraform | >= 1.11, < 2 |
+| google | >= 7.0, < 9 |
+| google-beta | >= 7.0, < 9 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| google | >= 7.0, < 8.6 |
-| google-beta | >= 7.0, < 8.6 |
+| google | >= 7.0, < 9 |
+| google-beta | >= 7.0, < 9 |
 
 ## Modules
 
