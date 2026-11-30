@@ -194,7 +194,7 @@ data "aws_iam_policy_document" "bedrock_invoke" {
 # ConfigMap patchy-vars, roles <cluster>-<key>) is the one the manifests
 # expect.
 module "application" {
-  source = "git::https://github.com/bitwise-media-group/terraform-aws-eks-flux.git//modules/application?ref=9fa078f941c9ba8ef97d38eb1fd9ebea01a80999"
+  source = "git::https://github.com/bitwise-media-group/terraform-aws-eks-flux.git//modules/application?ref=14fb3e087c365fbc5610929bbf64e744a15aaea5" # v0.2.0
 
   name    = "patchy"
   cluster = var.cluster
