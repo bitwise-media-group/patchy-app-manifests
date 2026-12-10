@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/bitwise-media-group/patchy-app-manifests/compare/v0.1.0...v0.1.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.1 ([#64](https://github.com/bitwise-media-group/patchy-app-manifests/issues/64)) ([bbaa1f0](https://github.com/bitwise-media-group/patchy-app-manifests/commit/bbaa1f055763fbb75a9e487e44375b6bb9318ec7))
+
 ## 0.1.0 (2026-11-30)
 
 
